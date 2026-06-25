@@ -1,0 +1,117 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-O3",
+      "-Wall",
+      "-I.",
+      "-Isrc/types",
+      "-Isrc/utils/hash",
+      "-Isrc/utils",
+      "-Isrc/",
+      "-Isrc/vm",
+      "-Isrc/vm/instructions",
+      "-Isrc/vm/registers",
+      "-Isrc/vm/types",
+      "-o",
+      "build/main",
+      "src/main.c"
+    ],
+    "directory": "/home/yyax/Projects/CustomVM",
+    "file": "/home/yyax/Projects/CustomVM/src/main.c",
+    "output": "/home/yyax/Projects/CustomVM/build/main"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-O3",
+      "-Wall",
+      "-I.",
+      "-Isrc/types",
+      "-Isrc/utils/hash",
+      "-Isrc/utils",
+      "-Isrc/",
+      "-Isrc/vm",
+      "-Isrc/vm/instructions",
+      "-Isrc/vm/registers",
+      "-Isrc/vm/types",
+      "-o",
+      "build/main",
+      "src/utils/hash/main.c"
+    ],
+    "directory": "/home/yyax/Projects/CustomVM",
+    "file": "/home/yyax/Projects/CustomVM/src/utils/hash/main.c",
+    "output": "/home/yyax/Projects/CustomVM/build/main"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-O3",
+      "-Wall",
+      "-I.",
+      "-Isrc/types",
+      "-Isrc/utils/hash",
+      "-Isrc/utils",
+      "-Isrc/",
+      "-Isrc/vm",
+      "-Isrc/vm/instructions",
+      "-Isrc/vm/registers",
+      "-Isrc/vm/types",
+      "-o",
+      "build/main",
+      "src/vm/main.c"
+    ],
+    "directory": "/home/yyax/Projects/CustomVM",
+    "file": "/home/yyax/Projects/CustomVM/src/vm/main.c",
+    "output": "/home/yyax/Projects/CustomVM/build/main"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-O3",
+      "-Wall",
+      "-I.",
+      "-Isrc/types",
+      "-Isrc/utils/hash",
+      "-Isrc/utils",
+      "-Isrc/",
+      "-Isrc/vm",
+      "-Isrc/vm/instructions",
+      "-Isrc/vm/registers",
+      "-Isrc/vm/types",
+      "-o",
+      "build/main",
+      "src/vm/instructions/main.c"
+    ],
+    "directory": "/home/yyax/Projects/CustomVM",
+    "file": "/home/yyax/Projects/CustomVM/src/vm/instructions/main.c",
+    "output": "/home/yyax/Projects/CustomVM/build/main"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-c",
+      "-O3",
+      "-Wall",
+      "-I.",
+      "-Isrc/types",
+      "-Isrc/utils/hash",
+      "-Isrc/utils",
+      "-Isrc/",
+      "-Isrc/vm",
+      "-Isrc/vm/instructions",
+      "-Isrc/vm/registers",
+      "-Isrc/vm/types",
+      "-o",
+      "build/main",
+      "src/vm/registers/main.c"
+    ],
+    "directory": "/home/yyax/Projects/CustomVM",
+    "file": "/home/yyax/Projects/CustomVM/src/vm/registers/main.c",
+    "output": "/home/yyax/Projects/CustomVM/build/main"
+  }
+]
